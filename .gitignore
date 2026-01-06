@@ -1,0 +1,48 @@
+# ==========================================
+# 1. ASP.NET Core / C# / Visual Studio
+# ==========================================
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.sln
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+# ASP.NET Core specific
+appsettings.Development.json
+# Note: Keep appsettings.json, but ignore secrets
+# (Better to use User Secrets in ASP.NET)
+
+# ==========================================
+# 2. Angular / Node.js
+# ==========================================
+**/node_modules/
+**/dist/
+**/.angular/cache/
+.npm/
+npm-debug.log*
+yarn-error.log*
+
+# Angular CLI specific
+.editorconfig
+# (Optional) Ignore if you want developers to use their own
+.angular/
+
+# ==========================================
+# 3. Environment & OS
+# ==========================================
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
